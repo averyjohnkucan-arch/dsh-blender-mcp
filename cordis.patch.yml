@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-blender-mcp
+      name: dsh-blender-mcp
+      config: {}
